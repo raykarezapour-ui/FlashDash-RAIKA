@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { font-family: 'Vazirmatn', sans-serif; color: #eef5ff; background: #0b1d3a; font-synthesis: none; text-rendering: optimizeLegibility; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: radial-gradient(ellipse at 86% -10%, rgba(78,168,222,.13), transparent 38%), #0b1d3a; }
+button, input, textarea, select { font: inherit; }
+button { cursor: pointer; }
+::selection { background: #4ea8de55; }
+.panel { background: linear-gradient(145deg, rgba(20,46,80,.92), rgba(15,35,65,.92)); border: 1px solid rgba(146,183,222,.13); box-shadow: 0 15px 45px rgba(2,10,26,.17); }
+.muted { color: #9aafca; }
+.field { width: 100%; color: #eef5ff; background: #0c2140; border: 1px solid #2a4669; border-radius: 12px; padding: 11px 14px; outline: none; transition: .2s; }
+.field:focus { border-color: #4ea8de; box-shadow: 0 0 0 3px #4ea8de20; }
+.field::placeholder { color: #758ba8; }
+.btn-primary { background: #4ea8de; color: #071a31; font-weight: 700; border-radius: 12px; transition: .2s; }
+.btn-primary:hover { background: #6ec1e4; transform: translateY(-1px); }
+.btn-secondary { background: #17375d; color: #dcecff; border: 1px solid #294c72; border-radius: 12px; transition: .2s; }
+.btn-secondary:hover { background: #20466f; }
+.btn-ghost { color: #a9bdd6; border-radius: 10px; transition: .2s; }
+.btn-ghost:hover { background: #ffffff10; color: white; }
+.card-flip { animation: rise .35s ease both; }
+@keyframes rise { from { opacity:0; transform:translateY(12px) rotateX(-3deg) } to {opacity:1; transform:none} }
+.progress-track { height: 7px; background: #203b5e; border-radius: 9px; overflow: hidden; }
+.progress-fill { height: 100%; background: linear-gradient(90deg,#4ea8de,#b8a1e3); border-radius: inherit; transition: width .4s ease; }
+.modal-backdrop { background: #020a16bd; backdrop-filter: blur(7px); }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #294769; border-radius: 8px; }
